@@ -143,15 +143,20 @@
 
 ## 📊 GitHub Stats
 
+<!-- Cards generated daily by .github/workflows/profile-cards.yml -->
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Saiteja079&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saiteja079&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+  <img width="100%" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Profile details and contributions"/>
+</p>
+<p align="center">
+  <img width="49%" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub stats"/>
+  <img width="49%" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Most used languages"/>
+</p>
+<p align="center">
+  <img width="49%" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repos per language"/>
+  <img width="49%" src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="Productive time"/>
 </p>
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Saiteja079&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-</p>
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Saiteja079&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph"/>
 </p>
 
 <!-- Snake eating contributions (generated daily by .github/workflows/snake.yml) -->
